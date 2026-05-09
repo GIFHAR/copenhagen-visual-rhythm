@@ -8,7 +8,8 @@
     <script src='https://unpkg.com/leaflet.heat@0.2.0/dist/leaflet-heat.js'></script>
     <style>
         body { margin: 0; padding: 0; background: #1a1a1a; font-family: sans-serif; overflow: hidden; }
-        #map { height: 100vh; width: 100%; }
+        #map_container { height: 100vh; width: 100%; background: #1a1a1a; font-family: sans-serif; position: relative; overflow: hidden; }
+        #custom_map { height: 100%; width: 100%; }
         .map-control-overlay { position: absolute; background: rgba(18, 18, 18, 0.9); border-radius: 10px; padding: 15px; z-index: 1000; color: white; border: 1px solid rgba(255,255,255,0.1); }
         #filter-container { top: 15px; left: 15px; }
         #timeline-container { bottom: 30px; left: 50%; transform: translateX(-50%); width: 60%; text-align: center; }
@@ -45,19 +46,21 @@
     </style>
 </head>
 <body>
-    <div id='map'></div>
-    <div id='filter-container' class='map-control-overlay'>
-        <b>FILTERS</b><br>
-        <label><input type='checkbox' id='filter-dedicated' checked> Dedicated</label><br>
-        <label><input type='checkbox' id='filter-smartphone' checked> Smartphone</label>
-    </div>
-    <div id='timeline-container' class='map-control-overlay'>
-        <div style='display:flex; justify-content:space-between; align-items:center;'>
-            <span>TIMELINE</span>
-            <button id='play-pause-btn'><span id='btn-icon'>▶</span></button>
-            <span id='time-display'>12:00 PM</span>
+    <div id='map_container'>
+        <div id='custom_map'></div>
+        <div id='filter-container' class='map-control-overlay'>
+            <b>FILTERS</b><br>
+            <label><input type='checkbox' id='filter-dedicated' checked> Dedicated</label><br>
+            <label><input type='checkbox' id='filter-smartphone' checked> Smartphone</label>
         </div>
-        <input type='range' id='timeline-slider' min='0' max='23' value='12'>
+        <div id='timeline-container' class='map-control-overlay'>
+            <div style='display:flex; justify-content:space-between; align-items:center;'>
+                <span>TIMELINE</span>
+                <button id='play-pause-btn'><span id='btn-icon'>▶</span></button>
+                <span id='time-display'>12:00 PM</span>
+            </div>
+            <input type='range' id='timeline-slider' min='0' max='23' value='12'>
+        </div>
     </div>
     <script>
         (function() {
@@ -86,7 +89,7 @@
                 { name: 'Valbyparken', lat: 55.6441, lon: 12.5195 }
             ];
 
-            const map = L.map('map', { center: [55.6761, 12.5683], zoom: 12.5, zoomControl: false });
+            const map = L.map('custom_map', { center: [55.6761, 12.5683], zoom: 12.5, zoomControl: false });
             L.tileLayer('https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png').addTo(map);
 
             landmarks.forEach(l => {

@@ -128,7 +128,7 @@ iframe {
   display: block;
 }
 
-.map-iframe { height: 800px; }
+.map-iframe { height: 700px; }
 
 /* Interaction Overlay Styles */
 .interaction-overlay {
