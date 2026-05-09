@@ -3,252 +3,192 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Through the Lens: Copenhagen’s Visual Rhythm</title>
-
-  <style>
-    body {
-      margin: 0;
-      font-family: Arial, Helvetica, sans-serif;
-      background: #f7f4ef;
-      color: #222;
-      line-height: 1.6;
-    }
-
-    header {
-      padding: 90px 12%;
-      background: linear-gradient(135deg, #1f2933, #485563);
-      color: white;
-    }
-
-    header h1 {
-      font-size: 48px;
-      margin-bottom: 16px;
-      line-height: 1.1;
-    }
-
-    header p {
-      font-size: 20px;
-      max-width: 750px;
-    }
-
-    section {
-      padding: 60px 12%;
-      max-width: 1200px;
-      margin: auto;
-    }
-
-    h2 {
-      font-size: 32px;
-      margin-bottom: 12px;
-      color: #1f2933;
-    }
-
-    p {
-      font-size: 18px;
-      max-width: 850px;
-    }
-
-    .chart-box {
-      margin: 35px 0 60px;
-      background: white;
-      padding: 18px;
-      border-radius: 16px;
-      box-shadow: 0 8px 25px rgba(0,0,0,0.08);
-    }
-
-    iframe {
-      width: 100%;
-      height: 620px;
-      border: none;
-      border-radius: 12px;
-    }
-
-    .small-iframe {
-      height: 520px;
-    }
-
-    footer {
-      padding: 40px 12%;
-      background: #1f2933;
-      color: white;
-      font-size: 15px;
-    }
-
-    a {
-      color: #2563eb;
-    }
-
-    footer a {
-      color: #93c5fd;
-    }
-  </style>
+  <title>The Two Rhythms of Copenhagen: A Tale of Two Lenses</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><circle cx=%2250%22 cy=%2250%22 r=%2245%22 fill=%22%231e3246%22 /><path d=%22M 50,5 A 45,45 0 0 1 50,95 Z%22 fill=%22%233498db%22 /><path d=%22M 50,5 A 45,45 0 0 0 50,95 Z%22 fill=%22%23e67e22%22 /><circle cx=%2250%22 cy=%2250%22 r=%2215%22 fill=%22%23fff%22 opacity=%220.3%22 /></svg>">
+  <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
   <header>
-    <h1>Through the Lens: Copenhagen’s Visual Rhythm</h1>
-    <p>
-      A data story exploring how Copenhagen is photographed across time, seasons,
-      devices, and urban space using photo-sharing metadata from 2019 to 2025.
-    </p>
+    <h1>The Two Rhythms of Copenhagen:<br>A Tale of Two Lenses</h1>
+    <p>Deconstructing the city's waking and sleeping hours through spatiotemporal data.</p>
   </header>
 
   <section>
-    <h2>Introduction</h2>
-    <p>
-      Cities are not only experienced through movement, work, and daily routines.
-      They are also captured through images. This project explores how Copenhagen
-      appears through photo activity: when people take photos, which devices they use,
-      and where visual attention is concentrated across the city.
+    <p class="intro">
+      Photography isn't just about saving memories; it's a unique footprint of how we explore a city. When we peel away the pixels of a photograph, what remains is <strong>pure behavioral data</strong>: a timestamp, a geographic coordinate, and a device model. To capture this, we turned to <span class="highlight">Flickr</span>. While platforms like Instagram or TikTok dominate casual, everyday sharing, Flickr has evolved into a dedicated sanctuary for serious hobbyists, semi-professionals, and photography purists. Crucially, unlike most modern social media platforms that strip image metadata upon upload, Flickr preserves the <strong>rich EXIF data</strong> of its public photos—acting as a massive, open-source archive of human movement, device usage, and intentional artistry. By extracting over 20,000 of these metadata records from Copenhagen, we discovered that the city doesn't just have one rhythm—it has <em>two</em>.
     </p>
 
     <p>
-      The dataset contains 25,000 geotagged photos from Copenhagen between 2019 and
-      2025. By analyzing timestamps, camera information, and coordinates, this story
-      investigates the visual rhythm of the city.
+      When we divide the lenses into two simple categories—<strong>Smartphones</strong> (the spontaneous observer) and <strong>Dedicated Cameras</strong> (the intentional creator)—a fascinating contrast in human behavior emerges.
     </p>
-  </section>
 
-  <section>
-    <h2>When is Copenhagen photographed?</h2>
+    <h2>The Daily Rhythm & The Lunchtime Peaks</h2>
     <p>
-      The first question is temporal: at what time of day does photo activity peak?
-      Hourly activity helps reveal whether Copenhagen is mostly photographed during
-      daytime, evening, or across the whole day.
+      At first glance, the daily activity rhythm of both Smartphones and Dedicated Cameras appears remarkably similar. Both curves sleep when the city sleeps, wake up with the sun, and crest around midday. On a macro level, photography—regardless of the device—follows the basic human biological clock.
     </p>
 
-    <div class="chart-box">
-      <iframe src="hourly_photo_activity.html" class="small-iframe"></iframe>
+    <p>
+      But the most striking difference lies at the edges of the day. Notice the early morning hours: from 5:00 AM to 9:00 AM, the dedicated camera's activity builds in a <em>smooth, deliberate curve</em>. These users are the <strong>early birds</strong>. Driven by the pursuit of the perfect shot, they are steadily moving through the city, capturing the soft morning light and the quiet, empty streets before the crowds arrive.
+    </p>
+
+    <p>
+      In contrast, the smartphone's awakening is <strong>abrupt</strong>. After remaining almost entirely dormant through the dawn, smartphone activity suddenly spikes at 9:00 AM—the universal hour the general public hits the streets, starts their commutes, and begins the day.
+    </p>
+
+    <p>
+      From that sudden 9:00 AM jump, the smartphone displays <em>vastly more stamina</em> into the evening. While the dedicated camera's activity hits its absolute peak just before noon and then begins a steady decline, the smartphone forms a wide, sustained plateau from noon until 2:00 PM—perfectly capturing the typical rhythm of lunch breaks and afternoon strolls.
+    </p>
+
+    <p>
+      Why does the dedicated camera decline so steadily in the afternoon? It isn't necessarily about fatigue; it is about the <strong>context of use</strong>. As the day progresses into the late afternoon and evening, city life shifts from sightseeing to socializing. We move into cafes, crowded restaurants, and dimly lit bars. In these intimate or indoor settings, the <strong>smartphone is the undisputed tool of choice</strong> for capturing moments, leaving the dedicated camera resting in the bag.
+    </p>
+
+    <div class="viz-container">
+      <div class="viz-box">
+        <img src="daily_rhythm.png" class="viz-img" alt="The Biological Clock of Photography">
+      </div>
+    </div>
+    <p class="caption">
+      <strong>The Biological Clock of Photography.</strong> This chart tracks the volume of photos taken across a 24-hour cycle. Notice the smooth early morning rise of the Dedicated Camera (orange) as hobbyists chase the light, contrasted by the sudden 9:00 AM spike and late-evening endurance of the Smartphone (blue) as city life transitions from morning commutes to nighttime socializing.
+    </p>
+
+    <h2>The Weekly Migration: Spontaneous vs. Intentional</h2>
+    <p>
+      Zoom out from a single day to a full seven-day week, and the behavioral chasm between our two lenses deepens. This is where the data draws a <strong>hard line</strong> between casual documentation and a deliberate, ritualistic act of creation.
+    </p>
+
+    <p>
+      Look at the smartphone heatmap. It hums with a consistent, restless energy from Monday to Friday. Notice that reliable flare of activity between 4:00 PM and 6:00 PM? That’s the <strong>universal pulse</strong> of a city clocking out. It’s the visual echo of locals leaving the office, catching up with friends over a Carlsberg, or pedaling home through picturesque streets. The smartphone is <em>inherently opportunistic</em>—always in hand, ready to freeze a fleeting moment before the light changes.
+    </p>
+
+    <p>
+      The digital camera, on the other hand, is an <strong>instrument of the weekend</strong>. Throughout the daily grind, its activity is practically dormant—a ghost town of pale hues. But when Saturday and Sunday afternoons roll around, the grid ignites. This reveals a fundamental truth about these users: pulling out a dedicated camera isn’t a reflex. It is a <strong>planned, intentional ceremony</strong>. It means packing a bag, committing the afternoon, and treating photography not as a byproduct of the day, but as the <em>destination itself</em>.
+    </p>
+
+    <div class="viz-container">
+      <div class="viz-box">
+        <img src="weekly_heatmap.png" class="viz-img" alt="The Opportunist vs. The Planner">
+      </div>
+    </div>
+    <p class="caption">
+      <strong>The Opportunist vs. The Planner.</strong> A day-by-hour heatmap comparing device usage. The smartphone (left) displays a consistent weekday pulse, peaking during post-work commutes. The dedicated camera (right) remains largely dormant during the workweek, only truly coming alive on Saturday and Sunday afternoons.
+    </p>
+
+    <h2>The Seasonal Shift: Two Awakenings in the North</h2>
+    <p>
+      If the weekly heatmap reveals <em>who</em> is behind the lens, the seasonal distribution reveals <em>what</em> they are chasing. Copenhagen’s dramatic shifts in daylight don’t just dictate the weather; they fundamentally alter how the city is seen and recorded.
+    </p>
+
+    <p>
+      Naturally, both devices suffer from what the data clearly shows as the <strong>"Nordic Winter Drop."</strong> When the sun dips below the horizon by 3:30 PM in December, and freezing winds sweep across the inner harbor, hands stay firmly shoved in pockets, and cameras remain zipped inside backpacks. Photography goes into hibernation. But as the ice thaws, our dataset uncovers not one, but two entirely different seasonal awakenings.
+    </p>
+
+    <p>
+      The smartphone’s ultimate peak doesn’t happen with the first signs of spring; it <strong>explodes in August</strong>. This is the undeniable digital footprint of the great European summer holiday. It is the visual tidal wave of foreign tourists flooding the vibrant, sun-drenched facades of Nyhavn, holding a traditional Danish ice cream in one hand and a smartphone in the other. The August peak is driven by volume, heat, and leisure.
+    </p>
+
+    <p>
+      But the dedicated camera <strong>beats the crowds</strong>. Cast your eye to the orange bar, and you will see its highest, most dramatic spike hits much earlier, in <strong>April</strong>.
+    </p>
+
+    <p>
+      This tells a deeply <em>hyper-local story</em>. For the intentional photographer, shooting isn't about warm weather; it’s about light and subject. As the harsh winter breaks, the days stretch longer, yet the sun remains low enough to cast that <strong>soft, cinematic Nordic light</strong>—a photographer’s absolute dream. This massive April peak is the heartbeat of local hobbyists stepping out to document the city’s rebirth, perfectly coinciding with the ephemeral, explosive blooming of the cherry blossoms at Bispebjerg Cemetery.
+    </p>
+
+    <p>
+      The data whispers a fascinating secret about Copenhagen: by the time the massive, smartphone-wielding tourist waves crash into the city in late summer, the dedicated photographers have already captured their seasonal masterpieces and quietly retreated from the crowds.
+    </p>
+
+    <div class="viz-container">
+      <div class="viz-box">
+        <img src="seasonal_rhythm.png" class="viz-img" alt="The Two Springs">
+      </div>
+    </div>
+    <p class="caption">
+      <strong>The Two Springs.</strong> Monthly distribution of photographs shows a massive divergence in peak seasons. The smartphone reaches its zenith during the August tourist boom, while the dedicated camera spikes in April—driven by local photographers capitalizing on the return of soft Nordic light and the blooming cherry blossoms.
+    </p>
+
+    <h2>Explore the Canvas: Mapping the Visual Divide</h2>
+    <p>
+      We’ve seen how these two devices diverge across the hours, days, and seasons, but where do these two rhythms physically manifest on the streets of Copenhagen?
+    </p>
+
+    <p>
+      The interactive map below is not just a playground; it is the <strong>geographic proof</strong> of our findings. To truly understand the <em>"Planner"</em> versus the <em>"Opportunist,"</em> you have to see where they go. We encourage you to actively test the data yourself. Use the timeline slider and device filters to uncover the spatial secrets of the city's visual footprint:
+    </p>
+
+    <p>
+      <span class="highlight">Press Play:</span> Hit the play button at the bottom to watch the city wake up and go to sleep. You will see the visual heartbeat of Copenhagen pulse as the hours tick by.
+    </p>
+
+    <p>
+      <span class="highlight">Filter by Lens:</span> Use the checkboxes to isolate Smartphones or Dedicated Cameras to reveal distinct behavioral territories.
+    </p>
+
+    <div class="observation-group">
+      <h3>Key Spatiotemporal Observations</h3>
+
+      <p>
+        <span class="highlight">The Morning Wake Up:</span> Keep an eye on the transition from 5:00 AM to 9:00 AM. If you filter for the Dedicated Camera, you'll see a smooth, steady buildup of activity across the city as planners head out to catch the morning light. Switch to the Smartphone, and the map stays mostly quiet until 9:00 AM, when it suddenly explodes with activity. This geographic shift perfectly reinforces the narrative of the deliberate <em>"Planner"</em> versus the opportunistic <em>"Everyday Commuter."</em>
+      </p>
+
+      <p>
+        <span class="highlight">Explore Valbyparken:</span> Keep the Dedicated Camera selected and scrub through the early morning hours. You will see a burst of activity in Valbyparken that completely vanishes by the afternoon. Now, switch to the Smartphone—the park remains completely dark all day. This stark contrast highlights a <strong>specialized pursuit</strong>: professional and hobbyist photographers flocking to the park's open horizons and rich wildlife to capture the morning <em>"Golden Hour"</em> and early nature rhythms, a deliberate act entirely removed from casual smartphone documentation.
+      </p>
+
+      <p>
+        <span class="highlight">The Midday Ski Run at CopenHill:</span> Filter for the Smartphone and slide the timeline to 11:00 AM and 12:00 PM. You will see a dense cluster of activity at Amager Bakke (CopenHill), the city's famous waste-to-energy plant with a rooftop ski slope. Now, switch to the Dedicated Camera—it is practically empty. Why? A perfect storm of convenience and lighting rules. At midday, the sun casts harsh, flat light that professional architectural photographers avoid, preferring the dramatic <em>"Golden Hour"</em> instead. Meanwhile, skiers and hikers are hitting the slopes, relying on pocket-ready smartphones to capture selfies and action shots without risking bulky gear on a physical climb.
+      </p>
+
+      <p>
+        <span class="highlight">The Stadium Effect at Parken:</span> Focus on the national stadium. At exactly 7:00 PM, you'll see a massive spike in Smartphone activity as fans arrive for concerts or matches, taking selfies while the stadium lights are on. But at 8:00 PM, when the main event starts and the lights go down, smartphones vanish, replaced by a sudden, intense burst of Dedicated Cameras. This is the data-driven footprint of the music industry's strict <strong>"Three-Song Rule,"</strong> where professional media are granted access to the photo pit for exactly 15 minutes before being escorted out.
+      </p>
     </div>
 
-    <p>
-      The hourly pattern gives an overview of the city’s daily visual rhythm. Peaks
-      in the chart may reflect moments when people are more active outdoors, when
-      lighting conditions are better, or when tourist and leisure activities are more common.
-    </p>
-  </section>
-
-  <section>
-    <h2>Do smartphones and cameras follow the same daily rhythm?</h2>
-    <p>
-      Photo activity can also depend on the device used. Smartphones often support
-      spontaneous everyday photography, while dedicated cameras may reflect more planned
-      or intentional photo-taking.
-    </p>
-
-    <div class="chart-box">
-      <iframe src="hourly_photo_activity_by_device.html" class="small-iframe"></iframe>
+    <div class="viz-container">
+      <div class="viz-box">
+        <div id="map-interaction-overlay" class="interaction-overlay">
+           <div class="interaction-message">Click to interact with the map</div>
+        </div>
+        <iframe src="copenhagen_map_autoplay.html" class="map-iframe"></iframe>
+      </div>
     </div>
-
-    <p>
-      Comparing devices helps distinguish casual mobile photography from camera-based
-      photography. If both device types peak at similar hours, they may follow the same
-      urban rhythm. If they differ, it suggests that different photographers experience
-      and document the city in different ways.
-    </p>
-  </section>
-
-  <section>
-    <h2>How does photo activity change across the year?</h2>
-    <p>
-      Copenhagen changes strongly across seasons. Daylight, weather, tourism, and outdoor
-      activities can all influence when people choose to take and share photos.
+    <p class="caption">
+      <strong>The Spatiotemporal Map of Copenhagen.</strong> Hit 'Play' to watch the geographic footprint of photography shift across the city over a 24-hour period. Toggle the filters to see where the intentional photographers go during the day, versus where the spontaneous smartphone users gather at night.
     </p>
 
-    <div class="chart-box">
-      <iframe src="monthly_photo_activity.html" class="small-iframe"></iframe>
-    </div>
-
+    <h2>Conclusion</h2>
     <p>
-      Monthly activity helps reveal whether Copenhagen is photographed more during warmer,
-      brighter months or whether photo activity remains stable throughout the year.
-    </p>
-  </section>
-
-  <section>
-    <h2>Seasonal rhythm by device type</h2>
-    <p>
-      This chart compares monthly photo activity between smartphones and dedicated cameras.
-      Both device types show seasonal changes, but the differences can reveal whether casual
-      mobile photography and camera-based photography follow the same rhythm throughout the year.
-    </p>
-
-    <div class="chart-box">
-      <iframe src="monthly_photo_activity_by_device.html" class="small-iframe"></iframe>
-    </div>
-
-    <p>
-      If smartphone activity stays relatively high across many months, it may suggest that
-      mobile photography is part of everyday city life. If dedicated camera activity increases
-      more strongly in certain months, it may suggest more intentional photography trips during
-      visually attractive seasons.
-    </p>
-  </section>
-
-  <section>
-    <h2>Where are Copenhagen’s visual hotspots?</h2>
-    <p>
-      Time tells only one part of the story. The geospatial data shows where photo activity
-      is concentrated across the city. Brighter areas in the heatmap represent locations with
-      a higher density of photos.
-    </p>
-
-    <div class="chart-box">
-      <iframe src="copenhagen_photo_heatmap.html"></iframe>
-    </div>
-
-    <p>
-      These hotspots should not be interpreted simply as the most crowded places in Copenhagen.
-      Since the dataset comes from photo-sharing activity, the map reflects where people choose
-      to take and upload photos, not necessarily where all urban activity happens.
-    </p>
-  </section>
-
-  <section>
-    <h2>Individual photo locations</h2>
-    <p>
-      While the heatmap summarizes density, this point map shows a sample of individual photo
-      locations. A sample is used to keep the map readable and lightweight for the website.
-    </p>
-
-    <div class="chart-box">
-      <iframe src="copenhagen_photo_points.html"></iframe>
-    </div>
-  </section>
-
-  <section>
-    <h2>Discussion</h2>
-    <p>
-      This project shows that Copenhagen’s visual rhythm can be studied through time, season,
-      device type, and location. The analysis suggests that photo-sharing data can reveal how
-      people visually document the city, but it also has limitations.
+      When we began this project, we stripped away the actual photographs, leaving behind nothing but cold numbers: timestamps, geographic coordinates, and device models. Yet, without seeing a single pixel, we saw the city more clearly than ever. We discovered that a camera is more than just a tool for capturing light—it is a <strong>powerful proxy for human intent</strong>.
     </p>
 
     <p>
-      The dataset does not represent every person in Copenhagen. It only represents people who
-      took geotagged photos and shared them online. Therefore, the results should be understood
-      as patterns of visual documentation rather than complete patterns of urban life.
-    </p>
-  </section>
-
-  <section>
-    <h2>Explainer Notebook</h2>
-    <p>
-      The full technical analysis, including data cleaning, preprocessing, basic statistics,
-      methodology, and visualization choices, is available in the explainer notebook.
+      The data reveals two entirely different versions of Copenhagen living side-by-side. One is the city of the <em>"Planner"</em> (the Dedicated Camera)—a city of soft morning light, blooming cherry blossoms in April, and deliberate weekend trips to quiet parks. The other is the city of the <em>"Opportunist"</em> (the Smartphone)—a city that pulses with the energy of evening commutes, peaks during the August tourist wave, and thrives in the dynamic, crowded spaces of nightlife and active recreation.
     </p>
 
     <p>
-      <a href="project.ipynb">View the explainer notebook</a>
+      More importantly, this metadata exposes the <strong>invisible forces that shape our behavior</strong>. From the harsh midday sun forcing professional lenses away from CopenHill, to the strict music industry regulations dictating the exact minute a flash fires at Parken Stadium, our digital footprints are governed by environmental and societal rules we rarely even notice.
+    </p>
+
+    <p>
+      The next time you pull out a device to take a photo in Nyhavn or Tivoli, remember that you are doing much more than just saving a personal memory. You are casting a <strong>data-driven vote</strong> for how the city is used in that exact moment. Whether you are carefully framing the dawn with a heavy lens or snapping a quick selfie in the evening glow, you are adding your own quiet footstep to the vast, living rhythm of Copenhagen.
+    </p>
+
+    <p style="text-align: center; margin-top: 80px; font-family: 'Helvetica Neue', Arial, sans-serif;">
+      <a href="project.ipynb" style="color: #1e3246; font-weight: 700; text-decoration: none;">EXPLORE THE DATA NOTEBOOK →</a>
     </p>
   </section>
 
   <footer>
     <p>
-      Final Project for Social Data Analysis and Visualization 02806, Technical University of Denmark.
+      Final Project for Social Data Analysis and Visualization (02806)<br>
+      Technical University of Denmark (DTU)
     </p>
   </footer>
+
+  <script src="script.js"></script>
 
 </body>
 </html>
